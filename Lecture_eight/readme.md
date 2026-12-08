@@ -2,7 +2,7 @@
 
 Підготовка до лабораторної №7 «Розв’язання звичайних диференціальних рівнянь та їх систем», § 7.4 методички. У завданні 7.1 потрібно знайти загальний і частинний розв’язки, побудувати графік, обчислити значення у контрольній точці та виконати числове інтегрування. У 7.2 потрібно розв’язати систему двох рівнянь, у 7.3 — рівняння другого порядку на [0, 2].
 
-[Слайди PDF](Lecture_8_ODE.pdf) · [Математика PDF](Lecture_8_ODE_Math.pdf) · [LaTeX](Lecture_8_ODE_Math.tex) · [Чотири досліди у Google Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/lecture-8-ode/Lecture_eight/experiments.ipynb)
+[Слайди PDF](Lecture_8_ODE.pdf) · [Математика PDF](Lecture_8_ODE_Math.pdf) · [LaTeX](Lecture_8_ODE_Math.tex) · [Чотири досліди у Google Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/main/Lecture_eight/experiments.ipynb)
 
 Для дослідження оберіть питання, запишіть власний прогноз і перевірте його на прикладі. Пошукові фрази після питань підійдуть і для запиту до ШІ.
 

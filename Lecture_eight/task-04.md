@@ -1,6 +1,6 @@
 # 4. Поштовх пружини
 
-8–10 хвилин. Відкрийте [досліди у Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/lecture-8-ode/Lecture_eight/experiments.ipynb), запустіть клітинку імпорту та розділ 4.
+8–10 хвилин. Відкрийте [досліди у Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/main/Lecture_eight/experiments.ipynb), запустіть клітинку імпорту та розділ 4.
 
 Візьміть x(0) = 0 та спрогнозуйте знаки x(1) для двох напрямків поштовху. Перевірте прогноз. Задайте x(0) = 1 і порівняйте нахили графіків на старті. Чи залишилися криві дзеркальними відносно нуля?
 

@@ -1,6 +1,6 @@
 # 1. Дві чашки
 
-8–10 хвилин. Відкрийте [досліди у Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/lecture-8-ode/Lecture_eight/experiments.ipynb), запустіть клітинку імпорту та розділ 1.
+8–10 хвилин. Відкрийте [досліди у Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/main/Lecture_eight/experiments.ipynb), запустіть клітинку імпорту та розділ 1.
 
 Зафіксуйте кімнатну температуру 20 °C. Спрогнозуйте, чи можуть криві перетнутися. Порівняйте покази на 10-й хвилині для старту з 50 та 80 °C. Потім виставте 10 °C і поясніть знак початкової похідної.
 

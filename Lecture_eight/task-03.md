@@ -1,6 +1,6 @@
 # 3. Два баки
 
-8–10 хвилин. Відкрийте [досліди у Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/lecture-8-ode/Lecture_eight/experiments.ipynb), запустіть клітинку імпорту та розділ 3.
+8–10 хвилин. Відкрийте [досліди у Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/main/Lecture_eight/experiments.ipynb), запустіть клітинку імпорту та розділ 3.
 
 Порівняйте k = 0,25 і 0,5. Перед другим запуском передбачте запас у першому баку на четвертій хвилині за попереднім графіком. Перевірте також суму. Яку помилку можна пропустити, якщо дивитися лише на суму?
 

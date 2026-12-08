@@ -1,6 +1,6 @@
 # 2. Крок обчислення і крок виводу
 
-8–10 хвилин. Відкрийте [досліди у Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/lecture-8-ode/Lecture_eight/experiments.ipynb), запустіть клітинку імпорту та розділ 2.
+8–10 хвилин. Відкрийте [досліди у Colab](https://colab.research.google.com/github/mitikov/applied-math-compute/blob/main/Lecture_eight/experiments.ipynb), запустіть клітинку імпорту та розділ 2.
 
 Спрогнозуйте знак похибки Ейлера. Перевірте кроки 1, 2 і 5 хв. За незмінного кроку перемкніть кількість точок виводу SciPy. Запишіть похибки, число викликів правої частини й поясніть різницю між двома повзунками.
 
